@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 490" width="540" height="490">
+  <title>Sunfold morning bun</title>
+  <defs>
+    <pattern id="stripe" width="23" height="23" patternUnits="userSpaceOnUse" patternTransform="rotate(22)">
+      <rect width="23" height="23" fill="#fff6df"/>
+      <path d="M4 0V23" stroke="#d45435" stroke-width="6"/>
+    </pattern>
+    <path id="spark" d="M0-24 Q2-2 16 0 Q2 2 0 24 Q-2 2-16 0 Q-2-2 0-24" fill="#a22c17"/>
+  </defs>
+  <circle cx="269" cy="238" r="219" fill="#ffd8c0"/>
+  <g stroke="#441b19" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M16 320 204 181 524 314 329 466Z" fill="url(#stripe)"/>
+    <ellipse cx="269" cy="310" rx="216" ry="106" fill="#a22c17"/>
+    <ellipse cx="269" cy="300" rx="216" ry="106" fill="#fff6df"/>
+    <ellipse cx="269" cy="301" rx="185" ry="84" fill="none" stroke-width="2"/>
+    <ellipse cx="278" cy="319" rx="147" ry="55" fill="#441b19"/>
+    <g transform="rotate(-9 270 225)">
+      <path d="M105 204Q107 299 149 319C219 371 397 348 419 279L435 201Z" fill="#dc6027"/>
+      <path d="M118 229Q132 299 161 315M157 254Q165 315 193 331M222 281Q225 323 241 337M314 280L310 334M391 256Q385 297 375 310" fill="none"/>
+      <path d="M104 210C88 160 133 108 194 106C220 81 332 77 357 111C417 111 456 192 425 231C399 287 317 298 261 288C210 304 122 270 104 210Z" fill="#ffa844"/>
+      <path d="M144 157C184 104 357 91 397 169C439 252 254 295 175 236C115 191 207 132 308 155C395 175 341 248 243 226C180 212 239 164 296 193Q307 201 282 202" stroke="#8d351c" fill="none" stroke-width="16"/>
+      <path d="M140 158C186 108 341 91 391 165M162 217C132 166 245 128 312 150M225 207Q220 173 291 183" stroke="#ffdc88" fill="none" stroke-width="7"/>
+      <path d="M111 191Q109 230 151 248L163 291Q174 311 185 296L185 268Q209 281 234 278L244 310Q259 327 265 295L268 275Q354 291 401 245L400 271Q413 289 423 249L432 200Q407 259 333 261Q217 289 143 229Z" fill="#fff6df" stroke-width="3"/>
+      <path d="M158 142L201 191M196 119L268 165M297 105L349 143M352 177L398 210M270 241L296 259M142 185L174 207" stroke="#fff6df" stroke-width="11"/>
+    </g>
+    <path d="M211 76C180 54 232 49 209 26M268 66C243 44 290 38 271 12M326 78C302 60 344 52 329 33" fill="none"/>
+  </g>
+  <use href="#spark" x="91" y="123"/>
+  <use href="#spark" x="429" y="73"/>
+  <use href="#spark" x="476" y="169"/>
+  <use href="#spark" x="88" y="413"/>
+</svg>
